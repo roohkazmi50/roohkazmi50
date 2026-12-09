@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Rooh 👋
 
-<!--
-**roohkazmi50/roohkazmi50** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**HighLevel Success Strategist** at [Executions.io](https://executions.io). I build and run GoHighLevel systems that turn leads into booked calls.
 
-Here are some ideas to get you started:
+- I'm the main point of contact for clients, from kickoff to delivery.
+- I advise on CRM strategy and automation priorities, with a clear action plan.
+- I monitor CRM health to catch issues and bottlenecks before they affect leads.
+- I oversee daily CRM operations so pipelines, automations and integrations run reliably.
+- I lead and coordinate the technical team, turning client needs into quality-checked delivery.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+GoHighLevel · n8n · Make · Zapier · WordPress · Meta Ads · Google Ads · Twilio · HubSpot · Hubstaff · AI chat and voice agents · Webhooks and APIs
+
+### Recent result
+One campaign brought in **1.71K+ opt-ins**, **73 confirmed appointments** and a **70%+ confirmation rate**, all in one week.
+
+### Find me
+- Portfolio and case studies: [rooh.executions.io](https://rooh.executions.io)
+- LinkedIn: [syed-hussain-raza-kazmi](https://www.linkedin.com/in/syed-hussain-raza-kazmi)
+- Book a strategy call: [rooh.executions.io/#book](https://rooh.executions.io/#book)
