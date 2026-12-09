@@ -14,6 +14,11 @@ GoHighLevel · n8n · Make · Zapier · WordPress · Meta Ads · Google Ads · T
 ### Recent result
 One campaign brought in **1.71K+ opt-ins**, **73 confirmed appointments** and a **70%+ confirmation rate**, all in one week.
 
+### Open source
+Free Claude skills I built for my own work and shared:
+- [GHL Freelance Agent Skills](https://github.com/roohkazmi50/ghl-freelance-agent-skills): 3 skills for GHL, CRM and automation freelancers. Find leads, write proposals, build Fiverr gigs.
+- [Personal Brand Engine Skills](https://github.com/roohkazmi50/personal-brand-engine-skills): 6 skills that turn real work into posts, video scripts, carousels and a consistent LinkedIn, portfolio and resume.
+
 ### Find me
 - Portfolio and case studies: [rooh.executions.io](https://rooh.executions.io)
 - LinkedIn: [syed-hussain-raza-kazmi](https://www.linkedin.com/in/syed-hussain-raza-kazmi)
